@@ -83,7 +83,7 @@ struct [[nodiscard]] Vector3 {
 	}
 
 	_FORCE_INLINE_ Vector3::Axis min_axis_index() const {
-		return x < y ? (x < z ? Vector3::AXIS_X : Vector3::AXIS_Z) : (y < z ? Vector3::AXIS_Y : Vector3::AXIS_Z);
+		return x <= y ? (x <= z ? Vector3::AXIS_X : Vector3::AXIS_Z) : (y <= z ? Vector3::AXIS_Y : Vector3::AXIS_Z);
 	}
 
 	_FORCE_INLINE_ Vector3::Axis max_axis_index() const {
