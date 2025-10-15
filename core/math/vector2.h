@@ -76,7 +76,7 @@ struct [[nodiscard]] Vector2 {
 	}
 
 	_FORCE_INLINE_ Vector2::Axis min_axis_index() const {
-		return x < y ? Vector2::AXIS_X : Vector2::AXIS_Y;
+		return x <= y ? Vector2::AXIS_X : Vector2::AXIS_Y;
 	}
 
 	_FORCE_INLINE_ Vector2::Axis max_axis_index() const {
